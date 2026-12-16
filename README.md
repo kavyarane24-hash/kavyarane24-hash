@@ -81,3 +81,9 @@ An Environmental Intelligence & Compliance Management System developed as part o
     height="165"
   />
 </p>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=kavyarane24-hash&theme=tokyonight&hide_border=true&background=0D1117&ring=C792EA&fire=FF79C6&currStreakLabel=C792EA"
+  />
+</p>
