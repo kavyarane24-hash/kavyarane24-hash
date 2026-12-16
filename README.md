@@ -1,12 +1,12 @@
-<h1 align="center">Hello, I'm Kavya</h1>
+<div align="center">
 
-<h3 align="center">
-  AI & Data Science Student | Developer | Learner
-</h3>
+<img src="./assets/banner.png" width="100%" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+things+with+code+%E2%9C%A8" />
-</p>
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=C792EA&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science+Student;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Creating" />
+
+</div>
 
 ## 🌷 About Me
 
