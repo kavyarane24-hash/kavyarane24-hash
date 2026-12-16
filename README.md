@@ -38,3 +38,29 @@ currently: Learning, building & experimenting
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,react,git,github,vscode&theme=dark" />
 </p>
+
+---
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📌 Notice Decoder
+
+An AI-powered platform that simplifies college notices by extracting important information, generating summaries and helping students manage deadlines and events.
+
+**Tech Stack:** React · Node.js · Express · Gemini AI
+
+</td>
+<td width="50%" valign="top">
+
+### 🌍 Environmental Intelligence
+
+An Environmental Intelligence & Compliance Management System developed as part of HackOps 2.0.
+
+**Focus:** Environmental data analysis · Intelligence Engine · Compliance Management
+
+</td>
+</tr>
+</table>
