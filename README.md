@@ -33,3 +33,8 @@ currently: Learning, building & experimenting
 
 ✦ Coffee, code and creativity ☕
 
+## 💻 Tech Stack & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,react,git,github,vscode&theme=dark" />
+</p>
