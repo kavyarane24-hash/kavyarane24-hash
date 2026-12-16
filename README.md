@@ -66,29 +66,7 @@ An Environmental Intelligence & Compliance Management System developed as part o
 </table>
 
 
----
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=kavyarane24-hash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C792EA&icon_color=C792EA"
-    height="165"
-  />
-
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavyarane24-hash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C792EA"
-    height="165"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=kavyarane24-hash&theme=tokyonight&hide_border=true&background=0D1117&ring=C792EA&fire=FF79C6&currStreakLabel=C792EA"
-  />
-</p>
-
----
 
 ## 🌱 Currently Learning
 
