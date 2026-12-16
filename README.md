@@ -87,3 +87,43 @@ An Environmental Intelligence & Compliance Management System developed as part o
     src="https://github-readme-streak-stats.herokuapp.com/?user=kavyarane24-hash&theme=tokyonight&hide_border=true&background=0D1117&ring=C792EA&fire=FF79C6&currStreakLabel=C792EA"
   />
 </p>
+
+---
+
+## 🌱 Currently Learning
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-C792EA?style=flat-square&logo=googlecolab&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-8B72BE?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Data_Science-9370DB?style=flat-square"/>
+</p>
+
+<p align="center">
+  <i>✦ Learning something new every day ✦</i>
+</p>
+
+---
+
+## 🌐 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kaavya24/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-C792EA?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  
+  <a href="mailto:kavyarane24@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-9370DB?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:211033,50:6C3483,100:C792EA&height=120&section=footer"/>
+</p>
+
+<p align="center">
+  <i>"Somewhere between curiosity and code, ideas come alive."</i>
+  <br><br>
+  ✦ Thanks for visiting my little corner of GitHub ✦
+</p>
